@@ -450,12 +450,13 @@
       }
       .tagline {
         white-space: pre-line;
-        margin: 18px 24px 0;
+        margin: 18px 10px 0;
+        text-align: center;
         color: var(--ink);
         opacity: 0.9;
         font-size: calc(var(--bio-size, 16) * 1px);
-        line-height: 1.5;
-        text-wrap: pretty;
+        line-height: 1.65;
+        text-wrap: balance;
         overflow-wrap: anywhere;
         word-break: normal;
         hyphens: manual;
@@ -1848,8 +1849,8 @@
       html[data-shape="wave"] .hero-text { bottom: 9%; padding-bottom: 12px; }
       html[data-shape="round"] .hero-text { bottom: 12%; padding-bottom: 12px; }
       /* bio follows the Align setting like the prototype */
-      html:not(.al-center) .tagline { text-align: left; margin-left: 24px; margin-right: 24px; }
-      html.al-center .tagline { text-wrap: balance; }
+      /* bio stays centered and balanced like the reference card, whatever the header text alignment is */
+      html .tagline { text-align: center; margin-left: 10px; margin-right: 10px; }
       /* buttons: roundness + spacing */
       html a.btn, html button.btn { border-radius: var(--rad, 14px); }
       html.dense #links { gap: 5px; }
