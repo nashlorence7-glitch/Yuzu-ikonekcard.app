@@ -450,12 +450,16 @@
       }
       .tagline {
         white-space: pre-line;
-        margin: 18px 10px 0;
+        margin: 18px 24px 0;
         color: var(--ink);
         opacity: 0.9;
         font-size: calc(var(--bio-size, 16) * 1px);
-        line-height: 1.65;
-        text-wrap: balance;
+        line-height: 1.5;
+        text-wrap: pretty;
+        overflow-wrap: anywhere;
+        word-break: normal;
+        hyphens: manual;
+        max-width: 100%;
         font-family: "Playfair Display", Georgia, "Times New Roman", serif;
         font-style: italic;
         font-weight: 500;
@@ -1844,7 +1848,8 @@
       html[data-shape="wave"] .hero-text { bottom: 9%; padding-bottom: 12px; }
       html[data-shape="round"] .hero-text { bottom: 12%; padding-bottom: 12px; }
       /* bio follows the Align setting like the prototype */
-      html:not(.al-center) .tagline { text-align: left; margin-left: 2px; margin-right: 2px; }
+      html:not(.al-center) .tagline { text-align: left; margin-left: 24px; margin-right: 24px; }
+      html.al-center .tagline { text-wrap: balance; }
       /* buttons: roundness + spacing */
       html a.btn, html button.btn { border-radius: var(--rad, 14px); }
       html.dense #links { gap: 5px; }
